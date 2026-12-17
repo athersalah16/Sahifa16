@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AppCategorySection } from "@/app/qr-guide/components/AppCategorySection";
+import { AppCategorySection } from "@/app/qr-guide/components/apps_guide/AppCategorySection";
 import { CategoryNavigation } from "@/app/qr-guide/components/CategoryNavigation";
 import { GuideHero } from "@/app/qr-guide/components/GuideHero";
 import { GuideIntroduction } from "@/app/qr-guide/components/GuideIntroduction";

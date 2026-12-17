@@ -1,4 +1,5 @@
 import type { ResourceLinks } from "@/types/resource.types";
+import Link from "next/link";
 
 type AppDownloadLinksProps = {
   links?: ResourceLinks;
@@ -15,7 +16,7 @@ export function AppDownloadLinks(props: AppDownloadLinksProps) {
 
   if (links.length === 0) {
     return (
-      <p className="mb-0 mt-auto pt-4 text-xs text-soft-beige">
+      <p className="mb-0 mt-auto pt-4 text-xs text-muted-foreground">
         الروابط الرسمية لم تُضف بعد.
       </p>
     );
@@ -24,17 +25,9 @@ export function AppDownloadLinks(props: AppDownloadLinksProps) {
   return (
     <ul className="mb-0 mt-auto flex list-none flex-wrap gap-2 p-0 pt-4" aria-label="روابط التطبيق">
       {links.map((link) => (
-        <li key={link.field}>
-          <a
-            className="inline-flex min-h-10 items-center rounded-md border border-border-gold/60 px-3 text-xs font-bold text-foreground transition-colors hover:border-primary hover:bg-surface focus-visible:outline-2 focus-visible:outline-primary"
-            href={props.links?.[link.field]}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {link.label}
-            <span className="sr-only"> (يفتح في نافذة جديدة)</span>
-          </a>
-        </li>
+       <Link  key={link.field} className="inline-flex min-h-10 items-center rounded-md border border-border-gold/60 px-3 text-xs font-bold text-foreground transition-colors hover:border-primary hover:bg-surface focus-visible:outline-2 focus-visible:outline-primary"
+            href={props.links?.[link.field]!}
+            target="_blank">{link.label}</Link>
       ))}
     </ul>
   );

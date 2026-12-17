@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/common/Logo";
 import {navigation } from "@/help_data/company/navigation.data";
+import {  ShoppingBagIcon } from "lucide-react";
 
 export function Header() {
   return (
@@ -27,6 +28,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
+       
       </div>
     </header>
   );

@@ -9,7 +9,7 @@ export function GuideIntroduction() {
         <h2 className="mb-3 font-display text-3xl font-bold leading-snug text-foreground">
           أدوات يومية، واختيارك يبقى لك.
         </h2>
-        <p className="mb-0 leading-8 text-soft-beige">
+        <p className="mb-0 leading-8 text-muted-foreground">
           هذه قائمة موارد اختيارية مرتبة بحسب فئات الدفتر. اختر منها ما يناسب
           احتياجك؛ لا يوجد ربط بين الموقع والتطبيقات، ولا حاجة إلى إنشاء حساب
           هنا أو مشاركة بياناتك.

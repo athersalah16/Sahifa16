@@ -11,7 +11,7 @@ export function CategoryNavigation({
       className="sticky top-1 z-10 mb-10 rounded-card border border-border-gold/40 bg-background/95 p-4 shadow-card backdrop-blur-md md:mb-16"
       aria-label="فئات الأدوات الرقمية"
     >
-      <p className="mb-3 text-xs font-semibold text-soft-beige">انتقل إلى فئة</p>
+      <p className="mb-3 text-xs font-semibold text-muted-foreground">انتقل إلى فئة</p>
       <ul className="m-0 flex gap-2 overflow-x-auto p-0 pb-1 scrollbar-thin">
         {categories.map((category, index) => (
           <li key={category.id}>

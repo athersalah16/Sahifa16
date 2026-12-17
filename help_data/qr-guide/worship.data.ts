@@ -36,6 +36,7 @@ export const worshipResources = {
       notebookUse: "حدّد صلواتك في الدفتر أولاً، واستخدم التطبيق للتنبيه فقط.",
       icon: "/icons/apps/bilal.png",
       pricing: "free",
+      links: { android: "https://play.google.com/store/search?q=bilal+%D8%A8%D9%84%D8%A7%D9%84&c=apps&hl=en" },
     },
     {
       id: "muslim-pro",

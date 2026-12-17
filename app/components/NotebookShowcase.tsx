@@ -14,7 +14,7 @@ export function NotebookShowcase() {
             title={notebook.name}
             description={notebook.description}
           />
-          <p className="mb-3 inline-block rounded-md border border-border-gold/50 bg-surface px-4 py-2 font-bold text-primary-light">
+          <p className="mb-3 inline-block rounded-md border border-border-gold/50 bg-surface px-4 py-2 font-bold text-primary">
             {notebook.duration}
           </p>
           <p className="mb-7 leading-8 text-foreground">
@@ -29,7 +29,7 @@ export function NotebookShowcase() {
             <div className="absolute inset-y-5 inset-s-5 w-px bg-primary/20" />
             <div className="w-44"><Logo /></div>
             <span className="my-4 h-px w-12 bg-primary" />
-            <span className="text-xs text-foreground">٩٠ يوماً</span>
+            <span className="text-xs text-primary-light">٩٠ يوماً</span>
           </div>
           <span className="absolute bottom-5 inset-s-5 text-xs text-foreground">
             خطوة صغيرة، كل يوم.

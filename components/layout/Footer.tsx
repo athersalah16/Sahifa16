@@ -17,7 +17,7 @@ export function Footer() {
           <p className="mb-0 text-xs font-bold text-primary">استكشف</p>
           {footerNavigation.map((item) => (
             <Link
-              className="text-sm text-soft-beige transition-colors hover:text-primary-light"
+              className="text-sm text-muted-foreground transition-colors hover:text-primary"
               key={item.href}
               href={item.href}
             >

@@ -15,7 +15,7 @@ export function HeroSection() {
           <h1 className="mb-5 font-display text-display font-bold tracking-tight text-foreground">
             صحيفة المعرفة
             <br />
-            <span className="text-primary-light">وصرح الحياة الهادئة.</span>
+            <span className="text-primary">وصرح الحياة الهادئة.</span>
           </h1>
           <p className="mb-8 max-w-xl text-base leading-8 text-foreground sm:text-lg">
             مساحة عربية للقراءة والتنظيم، تجعل المعرفة والعادات والعبادات والعمل
@@ -48,8 +48,8 @@ export function HeroSection() {
               <Logo />
             </div>
             <span className="my-5 h-px w-16 bg-primary" />
-            <p className="mb-2 text-sm tracking-wide text-foreground">٩٠ يوماً من المعرفة والاستمرارية</p>
-            <p className="mb-0 font-english text-[0.5rem] tracking-[0.16em] text-foreground">
+            <p className="mb-2 text-sm tracking-wide text-warm-white">٩٠ يوماً من المعرفة والاستمرارية</p>
+            <p className="mb-0 font-english text-[0.5rem] tracking-[0.16em] text-primary-light">
               READ • PLAN • BUILD
             </p>
           </div>

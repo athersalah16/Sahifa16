@@ -34,7 +34,7 @@ export function GuideTips() {
             <h3 className="mb-2 mt-2 text-base font-bold text-foreground">
               {tip.title}
             </h3>
-            <p className="mb-0 text-sm leading-7 text-soft-beige">
+            <p className="mb-0 text-sm leading-7 text-muted-foreground">
               {tip.description}
             </p>
           </article>
